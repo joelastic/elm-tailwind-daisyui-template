@@ -1,3 +1,3 @@
-import { Elm } from "./Main.elm";
+import Main from "./Main.elm";
 
-Elm.Main.init({ node: document.getElementById("app") });
+Main.init({ node: document.getElementById("app") });

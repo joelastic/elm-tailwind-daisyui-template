@@ -7,8 +7,15 @@
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.0",
+    "daisyui": "^5.5.20",
     "tailwindcss": "^4.3.0",
     "vite": "^8.0.14",
-    "vite-plugin-elm": "^3.0.1"
+    "vite-plugin-elm-watch": "^1.4.4"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild",
+      "@lydell/elm"
+    ]
   }
 }
